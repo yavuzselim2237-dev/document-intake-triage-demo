@@ -2,7 +2,7 @@
 
 > **Portfolio Engineering Demonstration (100% Synthetic Data)** — Deterministic-first B2B invoice and support-intake triage pipeline built with pure Python 3.12 standard library, pre-LLM PII redaction, `Decimal` 25% Nordic VAT reconciliation, SHA-256 duplicate detection, NUL/zero-width prompt-injection quarantine, `SEV1`–`SEV4` SLA routing, and an optional local Ollama (`qwen3.5:4b`) enrichment adapter with safe deterministic fallback.
 >
-> **Licensing Notice:** No open-source license has been auto-selected. See [`LICENSE`](LICENSE) for pending owner licensing confirmation.
+> **License:** Released under the [MIT License](LICENSE) (`Copyright (c) 2026 Yavuz Selim`).
 
 ---
 
@@ -325,4 +325,9 @@ This repository is an engineering demonstration and **explicitly does NOT includ
 - **Real EHF / PEPPOL BIS 3.0 XML Parser:** Add deterministic XML ingestion for Nordic electronic invoicing standards (Norway EHF, Sweden Svefaktura/PEPPOL, Denmark NemHandel).
 - **Nordic Multi-Rate VAT Matrix:** Extend line-level VAT reconciliation to handle mixed-rate invoices (e.g., Norwegian 25% standard, 15% food, 12% transport, and 0% export/reverse-charge lines).
 - **HTTP Service Wrapper & Async Worker Queue:** Wrap `NordicDocumentTriagePipeline` in a hardened REST/queue worker with Prometheus metrics and dead-letter handling.
-- **License:** Released under the [MIT License](LICENSE) (`Copyright (c) 2026 Yavuz Selim`).
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE) (`Copyright (c) 2026 Yavuz Selim`).
