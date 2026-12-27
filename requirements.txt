@@ -1,0 +1,4 @@
+# Core runtime uses Python 3.12 standard library only (zero external runtime dependencies).
+#
+# Optional development dependency (only required if regenerating PNG visuals via docs/generate_visuals.py):
+# Pillow>=10.0.0

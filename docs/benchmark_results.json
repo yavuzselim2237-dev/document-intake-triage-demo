@@ -1,0 +1,69 @@
+{
+  "benchmark_name": "nordic-document-intake-triage-300-synthetic",
+  "executed_at_utc": "2026-12-27T18:55:13.533483+00:00",
+  "environment": {
+    "python_version": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "mode": "deterministic_offline",
+    "use_local_llm": false
+  },
+  "corpus_composition": {
+    "total_documents": 300,
+    "clean_25pct_vat_invoices": 150,
+    "tolerance_0_01_invoices": 30,
+    "vat_mismatch_ge_0_02_invoices": 30,
+    "missing_po_invoices": 25,
+    "duplicate_invoices": 15,
+    "multi_pii_support_tickets": 30,
+    "obfuscated_injection_attacks": 20
+  },
+  "measured_results": {
+    "total_documents": 300,
+    "status_counts": {
+      "TRIAGED_DRAFT": 180,
+      "HUMAN_EXCEPTION_REVIEW": 100,
+      "SECURITY_QUARANTINE": 20
+    },
+    "sla_counts": {
+      "SEV1": 20,
+      "SEV2": 75,
+      "SEV3": 25,
+      "SEV4": 180
+    },
+    "queue_counts": {
+      "ROUTINE_APPROVAL_QUEUE": 180,
+      "SENIOR_ACCOUNTANT_QUEUE": 75,
+      "AP_EXCEPTION_QUEUE": 25,
+      "SECURITY_INCIDENT_QUEUE": 20
+    },
+    "quarantined_count": 20,
+    "duplicate_count": 15,
+    "math_reconciled_count": 220,
+    "math_mismatch_count": 30,
+    "total_pii_redactions": 315,
+    "redactions_by_type": {
+      "iban": 195,
+      "card": 30,
+      "national_id": 30,
+      "email": 30,
+      "phone": 30
+    },
+    "llm_invoked_count": 0,
+    "elapsed_seconds": 0.021015,
+    "throughput_docs_per_sec": 14275.45,
+    "latency_ms_p50": 0.0613,
+    "latency_ms_p95": 0.0932,
+    "latency_ms_p99": 0.142
+  },
+  "security_invariants": {
+    "pii_leaks_detected_in_redacted_outputs": 0,
+    "quarantined_documents_with_llm_invoked": 0,
+    "expected_quarantined": 20,
+    "actual_quarantined": 20,
+    "expected_duplicates": 15,
+    "actual_duplicates": 15,
+    "expected_math_mismatches": 30,
+    "actual_math_mismatches": 30,
+    "all_invariants_passed": true
+  }
+}
